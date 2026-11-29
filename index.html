@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bingo da Soberania Digital</title>
+<meta name="description" content="Já ouviu falar que soberania digital é impossível para o Brasil? Um bingo para desmontar mitos, com fontes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top band">
+  <nav class="nav" aria-label="Principal">
+    <a class="brand" href="#inicio">Bingo<span>da Soberania Digital</span></a>
+    <div class="links">
+      <a href="#cartela">Cartela</a>
+      <a href="#como-jogar">Como jogar</a>
+      <a href="#sobre">Sobre</a>
+      <a href="https://github.com/campagnucci/bingo-soberania-digital" rel="noopener">GitHub</a>
+    </div>
+  </nav>
+
+  <div class="hero" id="inicio">
+    <h1>Já ouviu falar que soberania digital é impossível para o Brasil?</h1>
+    <p class="lede">Cada casa desta cartela traz uma frase que a gente escuta por aí sobre tecnologia, dados e dependência das big techs. Vire a carta para desmontar o mito, com fontes para conferir.</p>
+    <div class="score" aria-live="polite">
+      <div class="meter"><i id="meterFill"></i></div>
+      <p><b id="count">0</b> de <span id="total">24</span> mitos desmontados <span id="lines" class="lines"></span></p>
+      <button type="button" id="reset" class="ghost">Recomeçar</button>
+    </div>
+  </div>
+  <div class="filters" role="toolbar" aria-label="Filtrar por tema" id="filters"></div>
+</header>
+
+<main>
+  <section class="board-wrap band" id="cartela" aria-label="Cartela do bingo">
+    <div class="board">
+      <div class="heads" aria-hidden="true"><b>B</b><b>I</b><b>N</b><b>G</b><b>O</b></div>
+      <ol class="grid" id="grid"></ol>
+    </div>
+    <p class="note">Em cada carta, o botão "Ler mais" traz o texto completo e as fontes usadas.</p>
+  </section>
+
+  <section class="band how" id="como-jogar">
+    <h2>Como jogar</h2>
+    <ol class="steps">
+      <li><span class="dot c1"></span><h3>Escolha uma casa</h3><p>Procure uma frase que você já ouviu numa reunião, num debate ou num grupo de mensagens.</p></li>
+      <li><span class="dot c3"></span><h3>Vire a carta</h3><p>Veja a resposta curta e abra o texto completo para conhecer os dados e as fontes.</p></li>
+      <li><span class="dot c5"></span><h3>Feche uma linha</h3><p>Desmonte cinco mitos em linha, coluna ou diagonal e grite bingo. Depois, compartilhe.</p></li>
+    </ol>
+  </section>
+
+  <section class="band about" id="sobre">
+    <div>
+      <h2>Por que um bingo?</h2>
+      <p>Soberania digital é a capacidade de um país decidir sobre a própria infraestrutura, os próprios dados e as tecnologias de que depende. O debate costuma travar em frases prontas que parecem verdade, mas não resistem aos fatos.</p>
+      <p>O formato de bingo é inspirado no <a href="https://campagnucci.github.io/opendatabingo/">Bingo dos Dados Abertos</a>. As respostas reconhecem o que ainda falta fazer, mas mostram que há caminho: experiências brasileiras, como o Pix, e propostas internacionais, como a <a href="https://www.bertelsmann-stiftung.de/en/publications/publication/did/eurostack-a-european-alternative-for-digital-sovereignty">EuroStack</a>. Os textos também dialogam com a <a href="https://carta.soberania.digital/">Carta pela Soberania Digital</a> e com a agenda <a href="https://nossodigital.org/">Nosso Digital</a>.</p>
+    </div>
+    <div>
+      <h2>Contribua</h2>
+      <p>Este é um projeto aberto. Conhece outro mito, uma fonte melhor ou encontrou um erro? Abra uma issue ou envie uma sugestão no repositório.</p>
+      <p>Esta versão inicial foi desenvolvida por Fernanda Campagnucci.</p>
+      <a class="cta" href="https://github.com/campagnucci/bingo-soberania-digital/issues" rel="noopener">Sugerir um mito</a>
+    </div>
+  </section>
+</main>
+
+<footer class="band foot">
+  <p>Bingo da Soberania Digital. Conteúdo sob licença <a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br">CC BY 4.0</a>. Código aberto no <a href="https://github.com/campagnucci/bingo-soberania-digital">GitHub</a>.</p>
+</footer>
+
+<dialog id="modal" aria-labelledby="mTitle">
+  <form method="dialog" class="sheet">
+    <div class="mhead"><span class="chip" id="mCat"></span><span class="mnum" id="mNum"></span></div>
+    <p class="mmyth">Mito</p>
+    <h2 id="mTitle"></h2>
+    <p class="mreal">Na real</p>
+    <div id="mBody"></div>
+    <h3>Para saber mais</h3>
+    <ul id="mRefs"></ul>
+    <button class="close" value="close">Fechar</button>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+
+<script src="mitos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
