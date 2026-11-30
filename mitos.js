@@ -58,6 +58,13 @@ const R = {
   nosso4: { titulo: "Nosso Digital. Caderno 4: Pesquisa, desenvolvimento e inovação; economia, trabalho, ecossistemas abertos e mercados digitais, outubro de 2026", url: "https://nossodigital.org/wp-content/uploads/2026/10/Caderno-4-Agenda-Nosso-Digital-Pesquisa-Desenvolvimento-Inovacao.pdf" },
   gastoUsp: { titulo: "Jornal da USP. Setor público gasta bilhões com tecnologia estrangeira ao invés de investir em ciência nacional, 14/07/2025", url: "https://jornal.usp.br/?p=908509" },
   eduVigiada: { titulo: "Filipe Saraiva. Capitalismo de vigilância infiltra-se no ensino público (dados do projeto Educação Vigiada). Outras Palavras, 28/07/2020", url: "https://outraspalavras.net/tecnologiaemdisputa/capitalismo-de-vigilancia-infiltra-se-no-ensino-publico/" },
+  fiocruz: { titulo: "Sophia Vieira. Microsoft corta 98% do armazenamento de dados da Fiocruz. Outra Saúde (Outras Palavras), com base em reportagem do Núcleo, 20/03/2026", url: "https://outraspalavras.net/outrasaude/microsoft-corta-98-do-armazenamento-de-dados-fiocruz/" },
+  ufjf: { titulo: "Olhar Digital. Google: do limite de dados em universidades à multa de quase R$ 1 milhão, 21/03/2024", url: "https://olhardigital.com.br/2024/03/21/pro/do-limite-de-dados-em-universidades-a-multa-de-quase-um-milhao-de-reais-ao-google/" },
+  upi: { titulo: "CSIS. Ten Years of UPI: Implications of India's Digital Public Infrastructure for Data Protection, 01/05/2026", url: "https://www.csis.org/blogs/strategic-technologies-blog/ten-years-upi-implications-indias-digital-public-infrastructure" },
+  dinamarca: { titulo: "Computing. Denmark's Digital Ministry shifts from Microsoft to LibreOffice in push for sovereignty and savings, 09/07/2025", url: "https://www.computing.co.uk/news/2025/denmark-digital-ministry-drops-microsoft" },
+  tpi: { titulo: "EJIL: Talk!. Justice recoded: why it matters that the International Criminal Court embraced open source software and ditched Microsoft, 20/11/2025", url: "https://www.ejiltalk.org/justice-recoded-why-it-matters-that-the-international-criminal-court-embraced-open-source-software-and-ditched-microsoft/" },
+  govbr: { titulo: "Agência Gov. Gov.br alcança a marca de 175 milhões de usuários, 24/03/2026", url: "https://agenciagov.ebc.com.br/noticias/202603/gov-br-alcanca-a-marca-de-175-milhoes-de-usuarios" },
+  g20dpi: { titulo: "PNUD. G20 Digital Ministers Recognize Digital Public Infrastructure as an Accelerator of the SDGs, 19/08/2023", url: "https://www.undp.org/node/414761" },
   lc182: { titulo: "Lei Complementar nº 182/2021. Marco Legal das Startups (Contrato Público para Solução Inovadora)", url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp182.htm" }
 };
 
@@ -65,10 +72,10 @@ window.MITOS = [
   // linha 1
   {
     tema: "infra",
-    mito: "O Brasil não tem gente capaz de desenvolver software.",
-    real: "O Brasil tem uma das maiores comunidades de desenvolvedores do mundo: mais de 5,4 milhões de pessoas só no GitHub.",
-    detalhe: "<p>Segundo o relatório Octoverse 2024, do GitHub, o Brasil está entre as maiores comunidades de desenvolvedores da plataforma, com mais de 5,4 milhões de pessoas e crescimento de 27% em um ano. O país aparece entre os dez maiores nas projeções até 2028.</p><p>Além da comunidade de software livre, o Estado brasileiro tem empresas públicas de tecnologia, como Serpro e Dataprev, que operam sistemas críticos há décadas. O desafio não é a falta de capacidade, e sim dar escala, demanda e financiamento contínuo a quem já desenvolve aqui.</p>",
-    refs: [R.octoverse, R.serproNuvem]
+    mito: "O Brasil não tem gente nem empresas capazes de desenvolver tecnologia.",
+    real: "Tem 5,4 milhões de devs no GitHub e forma 111 mil pessoas em TIC por ano. Falta demanda e emprego formal.",
+    detalhe: "<p>Segundo o relatório Octoverse 2024, do GitHub, o Brasil está entre as maiores comunidades de desenvolvedores da plataforma, com mais de 5,4 milhões de pessoas e crescimento de 27% em um ano. O país aparece entre os dez maiores nas projeções até 2028.</p><p>A formação também cresce. O relatório mais recente da Brasscom (maio de 2026) contou 110.960 formados em cursos superiores de TIC em 2024, contra 69.750 em 2022, além de 12.930 formados na rede federal técnica. A conclusão do próprio relatório é que \"não falta gente, nem vaga\": o gargalo está na passagem da formação para o emprego formal, já que mais da metade do crescimento recente do setor foi em trabalho informal ou como MEI.</p><p>O Estado ainda tem empresas públicas de tecnologia, como Serpro e Dataprev, que operam sistemas críticos há décadas. O desafio não é falta de capacidade, e sim criar demanda qualificada e estável, inclusive pelo poder público, para reter esses talentos no país.</p>",
+    refs: [R.octoverse, R.brasscom, R.serproNuvem]
   },
   {
     tema: "nuvem",
@@ -108,10 +115,10 @@ window.MITOS = [
   },
   {
     tema: "infra",
-    mito: "Não temos mão de obra para isso.",
-    real: "O Brasil formou cerca de 111 mil pessoas em cursos superiores de TIC em 2024. O gargalo é levar essa gente ao emprego formal.",
-    detalhe: "<p>Por anos se falou em \"apagão\" de profissionais de tecnologia. O relatório mais recente da Brasscom (maio de 2026) mostra outro quadro: foram 110.960 formados em cursos superiores de TIC em 2024, contra 69.750 em 2022, além de 12.930 formados na rede federal técnica.</p><p>A conclusão do próprio relatório é que \"não falta gente, nem vaga\": o problema está na passagem da formação para o emprego formal, já que mais da metade do crescimento recente do setor foi em trabalho informal ou como MEI.</p><p>O desafio, então, é criar demanda qualificada e estável, inclusive pelo poder público, para reter esses talentos no país.</p>",
-    refs: [R.brasscom]
+    mito: "Infraestrutura digital é coisa de empresa privada. O Estado só precisa contratar.",
+    real: "Identidade, pagamentos e troca de dados são infraestrutura pública, como estradas. O gov.br já tem 175 milhões de usuários.",
+    detalhe: "<p>Assim como estradas e redes de energia, alguns sistemas digitais são a base sobre a qual todo o resto funciona: identidade digital, pagamentos e troca de dados entre órgãos e empresas. Em 2023, os ministros digitais do G20 descreveram essa infraestrutura pública digital como sistemas compartilhados, seguros, interoperáveis e baseados em padrões abertos, com governança voltada ao interesse público.</p><p>O Brasil tem exemplos fortes. O gov.br chegou a 175 milhões de usuários em março de 2026, com mais de 4.600 serviços federais e 8.700 serviços estaduais e municipais. O Pix, do Banco Central, mostrou que uma infraestrutura pública e aberta pode estimular a concorrência entre bancos e fintechs, em vez de substituí-las. A Índia seguiu o mesmo caminho com a IndiaStack, mas o Brasil pode fazer ainda melhor, seguindo padrões de direitos humanos e participação social.</p><p>O contraponto: ser público não basta. Se essas infraestruturas forem montadas sobre componentes fechados ou nuvens sob outra jurisdição, a dependência só muda de lugar. Por isso, a sociedade civil pede infraestruturas públicas com tecnologias livres e governança democrática. Além de serem transparentes e auditáveis, elas permitem que a sociedade civil e empresas que atuem com software livre participem dessa construção e evolução da tecnologia. E também podem ser apropriadas por estados e municípios, além de objeto de cooperação internacional.</p>",
+    refs: [R.g20dpi, R.govbr, R.pixScielo, R.upi, R.decalogo]
   },
   {
     tema: "nuvem",
@@ -211,16 +218,16 @@ window.MITOS = [
   {
     tema: "estado",
     mito: "Só o Brasil se preocupa com isso. O resto do mundo está tranquilo.",
-    real: "A Europa debate e investe pesado em soberania digital, com leis, fundos e propostas como a EuroStack.",
-    detalhe: "<p>A União Europeia aprovou a Lei dos Mercados Digitais (2022) para abrir mercados dominados por grandes plataformas. A Alemanha financia software livre com sua Sovereign Tech Agency. E a proposta EuroStack, apresentada em 2025, sugere € 300 bilhões em dez anos para construir uma infraestrutura digital europeia.</p><p>O próprio relatório da EuroStack lembra que mais de 80% das tecnologias digitais usadas na Europa são importadas. Se a Europa se preocupa, o Brasil tem ainda mais motivos.</p>",
-    refs: [R.dma, R.stf, R.eurostack]
+    real: "Da Índia à Dinamarca, governos e até tribunais internacionais estão reduzindo a dependência das big techs.",
+    detalhe: "<p>A Índia construiu sua própria infraestrutura pública digital, a IndiaStack, que reúne identidade digital, dados e o sistema de pagamentos UPI. Só em fevereiro de 2026, o UPI processou 16,6 bilhões de transações, e o país exige que dados sensíveis fiquem em servidores nacionais.</p><p>Na Europa, a União Europeia aprovou a Lei dos Mercados Digitais (2022), a Alemanha financia software livre com sua Sovereign Tech Agency e a proposta EuroStack sugere € 300 bilhões em dez anos para construir uma infraestrutura digital própria. Em 2025, o Ministério da Digitalização da Dinamarca começou a trocar o Microsoft Office pelo LibreOffice. A ministra disse que o país nunca deve depender tanto de tão poucos a ponto de não poder agir livremente. Copenhague e Aarhus anunciaram planos parecidos.</p><p>O Tribunal Penal Internacional também decidiu trocar o pacote da Microsoft pelo openDesk, de código aberto, depois de sofrer sanções do governo dos EUA em 2025. É um exemplo concreto do risco de depender de fornecedores sujeitos a outra jurisdição.</p>",
+    refs: [R.upi, R.dma, R.stf, R.eurostack, R.dinamarca, R.tpi]
   },
   {
     tema: "dados",
     mito: "Ferramenta gratuita de big tech na escola e na universidade não custa nada.",
-    real: "O preço são os dados. Mais de 70% das instituições públicas de ensino mapeadas usavam Google ou Microsoft.",
-    detalhe: "<p>O projeto Educação Vigiada, criado por pesquisadores da UFPA, da UnB e de organizações da sociedade civil, mapeou universidades, institutos federais e secretarias de educação e encontrou mais de 70% delas usando e-mail, armazenamento e ferramentas de Google ou Microsoft.</p><p>Esses serviços costumam chegar sem custo de licença, mas trazem dependência e coleta de dados da comunidade acadêmica, além do risco de mudanças unilaterais nas condições de uso.</p><p>O Decálogo para Soberania Digital propõe vedar a substituição da infraestrutura própria das universidades públicas por plataformas \"gratuitas\" que capturam dados, e garantir infraestrutura pública para ensino e pesquisa.</p>",
-    refs: [R.eduVigiada, R.decalogo]
+    real: "Custa os dados, e depois a conta chega: criada a dependência, as empresas cortam espaço e passam a cobrar.",
+    detalhe: "<p>O projeto Educação Vigiada, criado por pesquisadores da UFPA, da UnB e de organizações da sociedade civil, mapeou universidades, institutos federais e secretarias de educação e encontrou mais de 70% delas usando e-mail, armazenamento e ferramentas de Google ou Microsoft.</p><p>O padrão se repete: a ferramenta chega de graça ou barata, a instituição migra tudo para ela e, depois, as condições mudam. Em 2022, o Google acabou com o armazenamento ilimitado para universidades. A UFJF, que tinha 700 TB guardados, foi uma das afetadas, e o Procon de Juiz de Fora multou a empresa em quase R$ 1 milhão.</p><p>Na Fiocruz, a Microsoft reduziu o espaço disponível de 30 petabytes para 730 terabytes, um corte de quase 98%. Ao mesmo tempo, o contrato de licenças subiu de R$ 8,6 milhões em 2024 para R$ 11,6 milhões em 2025, segundo reportagem do Núcleo. Dados de pesquisa em saúde pública ficam à mercê da estratégia comercial de uma empresa estrangeira.</p><p>O Decálogo para Soberania Digital propõe vedar a substituição da infraestrutura própria das universidades públicas por plataformas \"gratuitas\" que capturam dados, e garantir infraestrutura pública para ensino e pesquisa.</p>",
+    refs: [R.eduVigiada, R.ufjf, R.fiocruz, R.decalogo]
   },
   {
     tema: "ia",
@@ -237,3 +244,4 @@ window.MITOS = [
     refs: [R.gastoUsp, R.carta, R.eurostack]
   }
 ];
+
