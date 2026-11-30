@@ -150,6 +150,16 @@
     placar();
   });
 
+  // aviso de site em construção (fica fechado até a pessoa fechar a aba)
+  const obra = document.getElementById("obra");
+  if (obra) {
+    try { if (sessionStorage.getItem("bingo-obra-fechado") === "1") obra.hidden = true; } catch (e) {}
+    document.getElementById("fecharObra").addEventListener("click", () => {
+      obra.hidden = true;
+      try { sessionStorage.setItem("bingo-obra-fechado", "1"); } catch (e) {}
+    });
+  }
+
   // estado inicial
   cells.forEach((c, i) => { if (i !== FREE) pintar(c, abertos.has(i)); });
   placar();

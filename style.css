@@ -31,6 +31,17 @@ h3{font-size:18px;margin:0 0 .3em}
 button{font:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--c2);outline-offset:3px}
 
+/* aviso de site em construção */
+.obra{background:var(--c2);color:#2a1d00;border-bottom:6px solid transparent;border-image:repeating-linear-gradient(-45deg,#2a1d00 0 12px,var(--c2) 12px 24px) 6;padding:10px max(5vw,16px);font-size:15px}
+.obra{display:flex;align-items:center;gap:12px}
+.obra p{margin:0 auto;max-width:1240px;flex:1}
+.obra[hidden]{display:none}
+.fechar{flex:none;width:36px;height:36px;border:0;border-radius:50%;background:transparent;color:#2a1d00;font-size:24px;line-height:1;display:grid;place-items:center}
+.fechar:hover{background:rgba(0,0,0,.1)}
+.fechar:focus-visible{outline:3px solid #2a1d00}
+.obra b{font-weight:800}
+.obra a{color:inherit;font-weight:700;white-space:nowrap}
+
 /* topo */
 .top{background:var(--band);color:#fff;padding-bottom:clamp(80px,9vw,120px);position:relative}
 .nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;margin-bottom:clamp(24px,4vw,48px)}
