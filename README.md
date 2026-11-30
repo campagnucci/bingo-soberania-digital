@@ -8,7 +8,7 @@ Site estático (HTML, CSS e JavaScript puros), pronto para o GitHub Pages.
 - `index.html`: página
 - `style.css`: visual
 - `script.js`: cartela, virada das cartas, filtros, placar e detecção de bingo
-- `mitos.js`: **conteúdo**. Edite aqui os temas e os 24 mitos (por enquanto em Lorem Ipsum)
+- `mitos.js`: **conteúdo**. Edite aqui os temas e os 24 mitos 
 
 ## Rodar localmente
 
