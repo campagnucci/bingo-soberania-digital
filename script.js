@@ -117,6 +117,10 @@
     document.getElementById("mBody").innerHTML = `<p><strong>${esc(c.real)}</strong></p>` + (c.detalhe || ""); // detalhe vem do próprio repositório
     document.getElementById("mRefs").innerHTML = (c.refs || []).map(r => `<li><a href="${esc(r.url)}" rel="noopener">${esc(r.titulo)}</a></li>`).join("");
     if (modal.showModal) modal.showModal(); else modal.setAttribute("open", "");
+    // começa sempre do topo: o foco automático iria para o primeiro link (as fontes, no fim do texto)
+    const titulo = document.getElementById("mTitle");
+    titulo.focus({ preventScroll: true });
+    modal.scrollTop = 0;
   };
   modal.addEventListener("click", e => { if (e.target === modal) modal.close(); });
 
@@ -164,3 +168,4 @@
   cells.forEach((c, i) => { if (i !== FREE) pintar(c, abertos.has(i)); });
   placar();
 }
+
